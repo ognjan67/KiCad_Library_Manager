@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kilm"
+version = "0.1.0"
+description = "KiCad Library Manager - collect 3D models, import components, find duplicates and dead parts, back up your personal KiCad library"
+readme = "README.md"
+license = {file = "LICENSE"}
+authors = [{name = "Ognjan Petrovic"}]
+requires-python = ">=3.8"
+keywords = ["kicad", "library", "eda", "footprint", "symbol", "3d-models"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Environment :: X11 Applications :: Qt",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Electronic Design Automation (EDA)",
+]
+
+[project.optional-dependencies]
+gui = ["PySide6"]
+
+[project.urls]
+Homepage = "https://github.com/ognjan67/KiCad_Library_Manager"
+Issues = "https://github.com/ognjan67/KiCad_Library_Manager/issues"
+
+[project.scripts]
+kilm = "kilm.cli:main"
+
+[tool.setuptools]
+packages = ["kilm"]

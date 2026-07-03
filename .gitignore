@@ -1,0 +1,19 @@
+# local configuration (contains machine-specific paths)
+config.json
+
+# tool-generated data
+backups/
+attic/
+
+# python
+__pycache__/
+*.pyc
+
+# local/scratch files
+.claude/
+CLAUDE.md
+greska.png
+*.log
+gui_err.txt
+scan_output.txt
+out.txt
